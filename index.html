@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>راهنمای جامع چت‌بات‌های آفلاین</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <style>
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background-color: #f3e5f5; /* پس‌زمینه خیلی روشن بنفش */
+            color: #333;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(106, 27, 154, 0.15);
+            border-top: 5px solid #7b1fa2; /* بنفش تیره */
+        }
+        h1 {
+            color: #4a148c; /* بنفش خیلی تیره */
+            text-align: center;
+            border-bottom: 2px solid #e1bee7;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #6a1b9a; /* بنفش متوسط */
+            background-color: #f3e5f5;
+            padding: 10px 15px;
+            border-radius: 8px;
+            border-right: 5px solid #8e24aa;
+            margin-top: 30px;
+        }
+        h3 {
+            color: #7b1fa2;
+            margin-top: 20px;
+            border-bottom: 1px dashed #e1bee7;
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+        ul, ol {
+            margin-right: 20px;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .highlight-box {
+            background-color: #ede7f6; /* بنفش بسیار ملایم */
+            border: 1px solid #d1c4e9;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+        .step-box {
+            background-color: #fff;
+            border: 1px solid #ce93d8;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+        .step-number {
+            background-color: #7b1fa2;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 50%;
+            margin-left: 8px;
+            font-size: 0.9em;
+        }
+        .system-tier {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .tier-card {
+            border: 1px solid #e1bee7;
+            border-radius: 10px;
+            padding: 15px;
+            transition: transform 0.2s;
+        }
+        .tier-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(156, 39, 176, 0.2);
+        }
+        .tier-title {
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            display: block;
+        }
+        .low-end { border-right: 4px solid #ef5350; }
+        .mid-end { border-right: 4px solid #ffca28; }
+        .high-end { border-right: 4px solid #66bb6a; }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #d1c4e9;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #7b1fa2;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f3e5f5;
+        }
+        .footer {
+            margin-top: 50px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #6a1b9a;
+            border-top: 1px solid #e1bee7;
+            padding-top: 20px;
+        }
+        strong {
+            color: #4a148c;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🧠 راهنمای جامع چت‌بات‌های آفلاین</h1>
+
+    <div class="highlight-box">
+        <h3>چت‌بات آفلاین یعنی چه؟</h3>
+        <p>اجرای مدل هوش مصنوعی مستقیماً روی سخت‌افزار دستگاه شما، بدون نیاز به اینترنت. در این روش داده‌ها از دستگاه خارج نمی‌شوند (امنیت بالا) و سرعت اجرا کاملاً وابسته به قدرت سخت‌افزار شماست.</p>
+        <p><strong>معروف‌ترین مدل‌ها:</strong> LLaMA, Mistral, Gemma, Phi, Qwen<br>
+        <strong>ابزار پیشنهادی:</strong> LM Studio (کامپیوتر) و PocketPal (موبایل)</p>
+    </div>
+
+    <h2>🖥️ دسته‌بندی سیستم‌ها (راهنمای سخت‌افزار)</h2>
+    <div class="system-tier">
+        
+        <div class="tier-card low-end">
+            <span class="tier-title">🔴 سیستم ضعیف (Low-End)</span>
+            <p>مناسب استفاده سبک | <strong>رم:</strong> 4 تا 8 گیگ | <strong>CPU:</strong> i3/Ryzen 3</p>
+            <ul>
+                <li><strong>کاربرد:</strong> چت ساده (تحلیل سنگین یا کدنویسی ❌)</li>
+                <li><strong>مدل پیشنهادی:</strong> Phi-2, TinyLLaMA, Mistral 7B (نسخه کوانتایز شده Q4)</li>
+            </ul>
+        </div>
+
+        <div class="tier-card mid-end">
+            <span class="tier-title">🟡 سیستم متوسط (Mid-End)</span>
+            <p>بهترین انتخاب برای اکثر افراد | <strong>رم:</strong> 16 گیگ | <strong>GPU:</strong> GTX 1660/RTX 2060</p>
+            <ul>
+                <li><strong>کاربرد:</strong> چت روان، برنامه‌نویسی، تولید محتوا</li>
+                <li><strong>مدل پیشنهادی:</strong> Mistral 7B, LLaMA 3 8B, Qwen 7B</li>
+            </ul>
+        </div>
+
+        <div class="tier-card high-end">
+            <span class="tier-title">🟢 سیستم قوی (High-End)</span>
+            <p>سطح حرفه‌ای | <strong>رم:</strong> 32 تا 64 گیگ | <strong>GPU:</strong> سری RTX 30/40</p>
+            <ul>
+                <li><strong>کاربرد:</strong> تحلیل داده، کدنویسی سنگین، اجرای چند مدل همزمان</li>
+                <li><strong>مدل پیشنهادی:</strong> LLaMA 3 70B, Mixtral, Qwen 14B/32B</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2>💻 آموزش نصب روی کامپیوتر (LM Studio)</h2>
+    <p>ساده‌ترین روش با رابط کاربری زیبا برای ویندوز، مک و لینوکس.</p>
+    
+    <div class="step-box">
+        <p><span class="step-number">۱</span> <strong>دانلود و نصب:</strong></p>
+        <p>نسخه مربوطه را از سایت <a href="https://lmstudio.ai" style="color: #7b1fa2;">lmstudio.ai</a> دانلود و نصب کنید.</p>
+        
+        <p><span class="step-number">۲</span> <strong>جستجوی مدل:</strong></p>
+        <p>در نوار جستجوی برنامه، نام مدل (مثلاً <code>Llama 3</code>) را بنویسید.</p>
+        
+        <p><span class="step-number">۳</span> <strong>انتخاب هوشمند:</strong></p>
+        <p>مدل‌هایی که نوار سبز رنگ <strong>Recommended</strong> دارند را دانلود کنید (سازگار با سخت‌افزار شما).</p>
+
+        <p><span class="step-number">۴</span> <strong>شروع چت:</strong></p>
+        <p>مدل دانلود شده را از نوار بالا انتخاب کرده و چت کنید. 🎉</p>
+    </div>
+
+    <h2>📱 آموزش نصب روی موبایل (PocketPal)</h2>
+    <p>اپلیکیشن <strong>PocketPal AI</strong> یکی از بهترین ابزارها برای اجرای مدل‌های هوش مصنوعی روی گوشی‌های آیفون و اندروید است.</p>
+    
+    <div class="step-box">
+        <p><span class="step-number">۱</span> <strong>دانلود اپلیکیشن:</strong></p>
+        <ul>
+            <li><strong>iOS:</strong> معمولاً از طریق TestFlight (نسخه آزمایشی) در دسترس است.</li>
+            <li><strong>Android:</strong> دانلود فایل APK از گیت‌هاب پروژه یا سایت‌های معتبر.</li>
+        </ul>
+
+        <p><span class="step-number">۲</span> <strong>انتخاب مدل:</strong></p>
+        <p>وارد بخش <strong>Models</strong> شوید. می‌توانید مدل‌های معروف مثل <code>Phi-3</code> یا <code>Llama-3-8B</code> را مستقیماً دانلود کنید. این برنامه از فایل‌های با فرمت <code>.gguf</code> پشتیبانی می‌کند.</p>
+
+        <p><span class="step-number">۳</span> <strong>تنظیمات پیشنهادی:</strong></p>
+        <p>برای گوشی‌های متوسط، حتماً از مدل‌های <strong>Quantized (Q4_K_M)</strong> استفاده کنید تا سرعت مناسبی داشته باشید.</p>
+
+        <p><span class="step-number">۴</span> <strong>شروع گفتگو:</strong></p>
+        <p>پس از دانلود، روی نام مدل کلیک کنید و گفتگو را آغاز نمایید. تمام پردازش‌ها روی گوشی شما انجام می‌شود.</p>
+    </div>
+
+    <h2>📊 جدول خلاصه سریع</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>سیستم</th>
+                <th>RAM</th>
+                <th>مدل مناسب</th>
+                <th>پیشنهاد</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>ضعیف</td>
+                <td>4–8 GB</td>
+                <td>Phi / TinyLlama</td>
+                <td>فقط چت</td>
+            </tr>
+            <tr>
+                <td>متوسط</td>
+                <td>16 GB</td>
+                <td>Mistral 7B</td>
+                <td>بهترین انتخاب</td>
+            </tr>
+            <tr>
+                <td>قوی</td>
+                <td>32+ GB</td>
+                <td>LLaMA 70B</td>
+                <td>حرفه‌ای</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="highlight-box">
+        <h3>🎯 جمع‌بندی نهایی</h3>
+        <ul>
+            <li><strong>کامپیوتر:</strong> استفاده از LM Studio (آسان و قدرتمند).</li>
+            <li><strong>موبایل:</strong> استفاده از PocketPal (پشتیبانی عالی از فایل‌های GGUF).</li>
+            <li><strong>نکته مهم:</strong> هرچقدر مدل هوشمندتر باشد، به رم بیشتری نیاز دارد.</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        <p>تهیه و تنظیم: امیرحسین آویژه | AiVizheh.ir</p>
+    </div>
+</div>
+
+</body>
+</html>
